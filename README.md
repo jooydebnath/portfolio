@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Joy Debnath — Portfolio
 
-## Getting Started
+Personal portfolio website built with Next.js, showcasing projects, skills, reviews, and education — with animated stats, marquee-style sections, and a clean component-based layout.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- Hero section with avatar and intro
+- **Projects** grid (data-driven from `src/libs/projects.ts`)
+- **Skills**, **Reviews**, and **Education** sections
+- Animated counters (Stats) and scrolling marquee
+- Navbar/Footer shared layout
+
+## Content — make it yours
+
+All text content is centralized in `src/libs/`:
+
+```
+src/libs/
+  about.ts       About / intro content
+  projects.ts    Portfolio projects
+  skills.ts      Skills list
+  reviews.ts     Testimonials
+  education.ts   Education history
+  navlinks.ts    Navigation links
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Edit those files to update the site — no need to touch components.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Tech stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · Radix UI · Lucide icons · Framer Motion-style animations (`tw-animate-css`)
 
-## Learn More
+## Getting started
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm install
+npm run dev        # http://localhost:3000
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Production: `npm run build && npm start`. Lint: `npm run lint`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## License
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Private project — all rights reserved.
